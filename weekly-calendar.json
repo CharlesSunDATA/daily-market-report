@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "timezone_reference": "America/New_York",
   "verification_note": "官方公司IR／美國官方日曆核實；財報電話會議時間不等於財報發布時間。 2026-10-24：將無consensus forecast的YoY比較移至comparison欄，避免誤標為surprise。 2026-10-29：補入MSFT、GOOGL、KLAC、NOW、VRT官方結果；盤後價格僅作指示。 2026-10-30：補入AMZN、PWR、SNDK官方結果與PLTR/AMD/DDOG/QCOM官方日期；ALAB/ANET/ETN/MOD/SMCI等既有日期若未再次由IR核實，閱讀時視為待確認。",
   "earnings": [
@@ -786,10 +786,10 @@
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
       "date": "2026-12-09",
-      "session": "AMC",
+      "session": "unknown",
       "event_type": "estimate",
       "datetime_et": null,
-      "time_label": "Nasdaq 日曆預告（盤後）",
+      "time_label": "Nasdaq 日曆預告（未確認時段）",
       "focus": "確認營收、指引、訂單、CapEx 與毛利",
       "priority": 2,
       "status": "provider_unverified",
@@ -799,10 +799,10 @@
       "symbol": "CIEN",
       "name": "Ciena Corporation",
       "date": "2026-12-10",
-      "session": "BMO",
+      "session": "unknown",
       "event_type": "estimate",
       "datetime_et": null,
-      "time_label": "Nasdaq 日曆預告（盤前）",
+      "time_label": "Nasdaq 日曆預告（未確認時段）",
       "focus": "確認營收、指引、訂單、CapEx 與毛利",
       "priority": 2,
       "status": "provider_unverified",
@@ -1006,7 +1006,7 @@
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
   ],
-  "last_scan_at": "2026-12-10T11:26:36.369073+00:00",
+  "last_scan_at": "2026-12-11T11:37:53.493207+00:00",
   "results_verified_as_of": "2026-10-28",
   "earnings_results_verified_as_of": "2026-10-28"
 }
